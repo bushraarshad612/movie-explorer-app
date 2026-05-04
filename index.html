@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Movie Explorer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div>
+        <h1>Movie Explorer</h1>
+        <p>Browse movies, search, filter by rating, and save favorites locally.</p>
+      </div>
+      <div class="control-panel">
+        <div class="search-group">
+          <label for="searchInput">Search</label>
+          <input id="searchInput" type="search" placeholder="Search by title, genre or year" />
+        </div>
+        <div class="filter-group">
+          <label for="ratingFilter">Minimum rating</label>
+          <select id="ratingFilter">
+            <option value="0">All ratings</option>
+            <option value="5">5 stars</option>
+            <option value="4">4 stars</option>
+            <option value="3">3 stars</option>
+            <option value="2">2 stars</option>
+            <option value="1">1 star</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="genreFilter">Genre</label>
+          <select id="genreFilter">
+            <option value="all">All genres</option>
+            <option value="Sci-Fi">Sci-Fi</option>
+            <option value="Drama">Drama</option>
+            <option value="Adventure">Adventure</option>
+            <option value="Fantasy">Fantasy</option>
+            <option value="Action">Action</option>
+            <option value="Thriller">Thriller</option>
+          </select>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section-header">
+        <h2>Available Movies</h2>
+        <p id="movieCount">Loading movies...</p>
+      </section>
+      <div id="movieGrid" class="grid"></div>
+
+      <section class="section-header">
+        <h2>Your Favorites</h2>
+        <p id="favoriteCount">No favorites yet.</p>
+      </section>
+      <div id="favoriteContainer" class="grid"></div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
